@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cute Pets | Adopt a Best Friend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Typography & Navigation -->
+  <nav class="navbar" data-inspect="Navbar" data-inspect-desc="A sticky navigation bar providing constant access to main application links without consuming much vertical space.">
+    <a href="#" class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 4.73-.42 4.73 1.05 1.4 1.7 3.2 1.9 5.27h-1.8c-.2-1.6-.78-3.05-1.6-4.2-1.92-2.73-5.2-4.05-8.5-4.05s-6.58 1.32-8.5 4.05c-.82 1.15-1.4 2.6-1.6 4.2H2C2.2 10.93 2.85 9.13 3.9 7.73 3.9 7.73 1.98 3.58 3.38 3c1.39-.58 4.64.26 6.42 2.26.65-.17 1.33-.26 2-.26z"></path><path d="M7.5 14c-.83 0-1.5-.67-1.5-1.5S6.67 11 7.5 11s1.5.67 1.5 1.5S8.33 14 7.5 14z"></path><path d="M16.5 14c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"></path></svg>
+      Cute Pets
+    </a>
+    <div class="nav-links">
+      <a href="javascript:void(0)">Adopt</a>
+      <a href="javascript:void(0)">Success Stories</a>
+      <a href="javascript:void(0)" style="position: relative;">
+        Messages <span class="badge nav-badge" data-inspect="Status Badge" data-inspect-desc="A tiny indicator often used for unread notification counts. Positioned absolute relative to its parent text.">2</span>
+      </a>
+    </div>
+    <button class="btn btn-outline" style="padding: 0.4rem 0.8rem;" data-inspect="Outline Button" data-inspect-desc="A secondary action button that doesn't draw too much attention away from the primary purpose of the page.">Profile</button>
+  </nav>
+
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="hero" data-inspect="Hero Typography" data-inspect-desc="Large, high-contrast typography scaling gracefully. Intended to quickly communicate the value proposition of the app.">
+      <h1>Find your next best friend.</h1>
+      <p>Browse hundreds of adorable pets waiting for their forever homes. Our minimalist portal makes adoption simple and stress-free.</p>
+      <button class="btn btn-primary" style="font-size: 1rem; padding: 0.8rem 1.5rem;" data-inspect="Primary Button" data-inspect-desc="The main Call To Action (CTA). Its high contrast background draws the user's eye immediately.">View Available Pets</button>
+    </section>
+
+    <!-- Health Dashboard (Alerts, Progress, Tables) -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">My Application Dashboard</h2>
+        <p class="section-desc">Track your ongoing adoptions and pet records.</p>
+      </div>
+
+      <!-- Alert Component -->
+      <div class="alert alert-warning" data-inspect="Warning Alert" data-inspect-desc="A highly visible, temporary notification banner used to communicate important status changes or required actions.">
+        <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        <div>
+          <p>Action Required: Home Check Required</p>
+          <span>A volunteer needs to verify your yard fencing before the adoption of 'Buster' can proceed.</span>
+        </div>
+      </div>
+
+      <!-- Progress Component -->
+      <div class="progress-wrap" data-inspect="Progress Bar" data-inspect-desc="A visual indicator tracking completion status across a multi-step process like an application or file upload.">
+        <div class="progress-header">
+          <span>Adoption Progress (Buster)</span>
+          <span>Step 3 of 4</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-bar" style="width: 75%;"></div>
+        </div>
+      </div>
+
+      <!-- Table Component -->
+      <div class="table-container" data-inspect="Data Table" data-inspect-desc="The cleanest way to present structured, tabular data. Includes subtle hover states on rows for better readability.">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Pet Name</th>
+              <th>Status</th>
+              <th>Next Step</th>
+              <th>Date Applied</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Buster</strong> (Golden Retriever)</td>
+              <td><span class="badge badge-warning">Pending Home Check</span></td>
+              <td>Determine schedule</td>
+              <td>Oct 12, 2023</td>
+            </tr>
+            <tr>
+              <td><strong>Luna</strong> (Siamese Mix)</td>
+              <td><span class="badge badge-success" data-inspect="Status Badge" data-inspect-desc="A pill-shaped text label using semantic colors (green=success, yellow=warning) to instantly communicate status.">Adopted</span></td>
+              <td>Pick up</td>
+              <td>Sept 04, 2023</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Browse Pets (Tabs, Cards, Badges, Tooltips, Buttons) -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Browse Available Pets</h2>
+        <p class="section-desc">Looking for someone specific? Check out our newest arrivals.</p>
+      </div>
+
+      <!-- Tabs Component -->
+      <div class="tabs" data-inspect="Navigation Tabs" data-inspect-desc="A horizontal navigation structure for toggling between different views or filters without leaving the page context.">
+        <button class="tab active" data-filter="all">All Pets</button>
+        <button class="tab" data-filter="dogs">Dogs</button>
+        <button class="tab" data-filter="cats">Cats</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="grid">
+        <!-- Card 1 -->
+        <div class="card" data-category="dogs" data-inspect="Profile Card" data-inspect-desc="A contained unit of information. Incorporates an image, structured text, and direct actions (buttons) specific to the subject.">
+          <div class="card-img-container">
+            <span class="badge badge-accent" style="position: absolute; top: 10px; left: 10px; z-index: 10;">New Arrival</span>
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dog" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">
+              Charlie
+              <div class="tooltip-wrap" data-inspect="Icon Tooltip" data-inspect-desc="Reveals helpful text on hover. Keeps the UI clean by hiding secondary information until it's specifically requested by the user.">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ca8a04" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span class="tooltip">Adoption fee sponsored</span>
+              </div>
+            </h3>
+            <p class="card-subtitle">Beagle Mix • 2 Years</p>
+            <p style="font-size: 0.875rem; color: var(--fg); margin-bottom: 1rem;">Charlie is an energetic boy who loves long hikes and squeaky toys.</p>
+            <div class="card-footer">
+              <span class="badge badge-success">Available</span>
+              <button class="btn btn-secondary btn-adopt" data-name="Charlie" data-inspect="Secondary Button" data-inspect-desc="An action button that is important but not the primary focus of the entire page. Uses subtle background colors.">Adopt</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card" data-category="cats">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cat" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">
+              Bella
+              <div class="tooltip-wrap">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+                <span class="tooltip">Microchipped</span>
+              </div>
+            </h3>
+            <p class="card-subtitle">Domestic Shorthair • 6 Months</p>
+            <p style="font-size: 0.875rem; color: var(--fg); margin-bottom: 1rem;">A sweet and quiet kitten looking for a cozy lap to sleep on.</p>
+            <div class="card-footer">
+              <span class="badge badge-neutral">In Foster</span>
+              <button class="btn btn-secondary btn-adopt" data-name="Bella">Adopt</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs (Accordions) -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Common Questions</h2>
+        <p class="section-desc">Learn more about our adoption process.</p>
+      </div>
+
+      <!-- Accordion Component -->
+      <div class="accordion" data-inspect="Accordion List" data-inspect-desc="Vertically stacked headers that reveal hiding content. Excellent for FAQs, condensing long text, and preventing overwhelming page lengths.">
+        <div class="accordion-item">
+          <button class="accordion-header">
+            What are the adoption fees?
+            <svg class="accordion-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-inner">
+              Our standard adoption fees are $250 for dogs and $150 for cats. This covers vaccinations, spay/neuter surgery, and microchipping prior to adoption.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Adoption Form Modal (Modals, Forms, Inputs, Toggles, Checkboxes) -->
+  <div class="modal-overlay" id="adoption-modal" data-inspect="Modal Overlay & Dialog" data-inspect-desc="Focuses the user completely. Overlays the page with a dark backdrop to demand interaction with the dialog box before returning to the app.">
+    <div class="modal" data-inspect="Modal Dialog" data-inspect-desc="The container for the critical interaction. Often includes a header, a scrollable body (for forms/text), and a sticky footer for actions.">
+      <div class="modal-header">
+        <h3 class="modal-title">Adopt <span id="adopt-pet-name">a Pet</span></h3>
+        <button class="modal-close" id="close-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p style="color: var(--fg-muted); font-size: 0.875rem; margin-bottom: 1.5rem;">Fill out this preliminary application to express your interest.</p>
+        
+        <form id="adopt-form">
+          <div class="form-grid">
+            <div class="form-group" data-inspect="Text Input" data-inspect-desc="Standard single-line text field. Uses a subtle border that darkens on focus to indicate active typing state.">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-input" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-input" placeholder="Doe" required>
+            </div>
+            
+            <div class="form-group full-width">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-input" placeholder="jane@example.com" required>
+            </div>
+
+            <div class="form-group full-width" data-inspect="Custom Select Dropdown" data-inspect-desc="Provides a limited list of choices. Custom styled to match the text inputs identically.">
+              <label class="form-label">Residence Type</label>
+              <select class="form-select">
+                <option>House with fenced yard</option>
+                <option>House without fence</option>
+                <option>Apartment or Condo</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width" style="margin-top: 0.5rem;" data-inspect="Custom Checkbox" data-inspect-desc="Replaces the ugly default browser checkbox with a custom SVG checkmark animation inside a CSS-styled box.">
+              <label class="form-check">
+                <input type="checkbox" class="form-check-input" required>
+                <span style="font-size: 0.875rem; color: var(--fg);">I confirm I am over 18 years old.</span>
+              </label>
+            </div>
+            
+            <!-- Toggle Component -->
+            <div class="form-group full-width" style="border-top: 1px solid var(--border); padding-top: 1rem; margin-top: 0.5rem;">
+              <div style="display: flex; align-items: center; justify-content: space-between;" data-inspect="Toggle Switch" data-inspect-desc="A modern alternative to checkboxes for instant on/off boolean settings. Visually similar to mobile OS switches.">
+                <div>
+                  <p style="font-weight: 500; font-size: 0.875rem;">Join Newsletter</p>
+                  <p style="font-size: 0.75rem; color: var(--fg-muted);">Receive weekly updates on newly rescued animals.</p>
+                </div>
+                <label class="toggle">
+                  <input type="checkbox" checked>
+                  <span class="toggle-slider"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <div id="success-message" style="display: none;" class="alert alert-success">
+          <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <div>
+            <p>Application Submitted!</p>
+            <span>We'll review it and get back to you soon. This window will close automatically.</span>
+          </div>
+        </div>
+
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-ghost" id="cancel-modal" data-inspect="Ghost Button" data-inspect-desc="Often used for 'Cancel' actions. Has no background or border until hovered, preventing it from competing with the Primary button.">Cancel</button>
+        <button class="btn btn-primary" id="submit-form" data-inspect="Primary Button (+ Spinner State)" data-inspect-desc="Contains logic to replace its text with a spinning loader CSS animation upon click to indicate processing.">
+          <span class="btn-text">Submit Application</span>
+          <div class="spinner"></div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inspector Dashboard Floating Action Button -->
+  <div class="inspector-toolbar" id="inspector-toggle-btn">
+    <div class="inspector-toggle-wrap">
+      <label class="toolbar-switch">
+        <input type="checkbox" id="inspector-checkbox">
+        <span class="toolbar-slider"></span>
+      </label>
+      <span id="inspector-label-text">Inspect UI Components</span>
+    </div>
+  </div>
+
+  <!-- Inspector Floating Tooltip Tracker (Hidden by default) -->
+  <div class="inspector-popover" id="inspector-popover">
+    <span class="popover-badge">Component Info</span>
+    <h4 class="popover-title" id="popover-title">Component Name</h4>
+    <p class="popover-desc" id="popover-desc">Component Description goes here.</p>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
